@@ -1,16 +1,30 @@
-The creation of this style was funded by www.sparkBB.com - Free forum hosting services
-If you are looking for a free forum for your website please visit http://www.sparkBB.com
-
-We ask you please leave the link back at the bottom of this template or somewhere else on your website so we can continue to develop free layouts. Thank you.
-
+Editorial by HTML5 UP
+html5up.net | @ajlkn
+Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
 
 
-Can I distribute this template myself? 
--------------------------------------
+Say hello to Editorial, a blog/magazine-ish template built around a toggleable "locking"
+sidebar (scroll down to see what I mean) and an accordion-style menu. Not the usual landing
+page/portfolio affair you'd expect to see at HTML5 UP, but I figured for my 41st (!!!)
+template I'd change it up a little. Enjoy :)
 
-Yes you can. You can even add your own link in the footer, however, you must keep the original www.sparkBB.com link in the footer, unaltered.
+Demo images* courtesy of Unsplash, a radtastic collection of CC0 (public domain) images
+you can use for pretty much whatever.
+
+(* = not included)
+
+AJ
+aj@lkn.io | @ajlkn
 
 
-Where can I find more templates like this?
--------------------------------------
-http://www.free-template-download.com
+Credits:
+
+	Demo Images:
+		Unsplash (unsplash.com)
+
+	Icons:
+		Font Awesome (fontawesome.io)
+
+	Other:
+		jQuery (jquery.com)
+		Responsive Tools (github.com/ajlkn/responsive-tools)

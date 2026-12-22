@@ -6,11 +6,12 @@
         <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
         <link rel="stylesheet" href="assets/css/main.css" />
         <style>
-            .ficha-vinilo img[align="left"] { float: left; margin: 0 2em 1.5em 0; border-radius: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.15); }
-            .ficha-vinilo img[width="25"], .ficha-vinilo img[height="14"] { float: none !important; margin: 0 0 0 5px !important; box-shadow: none !important; vertical-align: middle; }
-            .ficha-vinilo iframe { max-width: 100%; border-radius: 8px; margin-top: 1.5em; }
-            @media screen and (max-width: 736px) { .ficha-vinilo img[align="left"] { float: none; display: block; margin: 0 auto 1.5em auto; } }
-        </style>
+.ficha-vinilo p[align="center"] { display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: 2em; text-align: left; max-width: 850px; margin: 0 auto; line-height: 1.8; }
+.ficha-vinilo img[align="left"] { float: none !important; margin: 0 !important; width: 240px; height: 240px; object-fit: cover; border-radius: 8px; box-shadow: 0 6px 18px rgba(0,0,0,0.18); }
+.ficha-vinilo img[width="25"], .ficha-vinilo img[height="14"] { float: none !important; margin: 0 0 0 6px !important; box-shadow: none !important; vertical-align: middle; width: 25px; height: 14px; }
+.ficha-vinilo iframe { display: block; width: 100%; max-width: 560px; height: 315px; margin: 2em auto 0 auto; border-radius: 8px; }
+@media screen and (max-width: 736px) { .ficha-vinilo p[align="center"] { flex-direction: column; align-items: center; text-align: center; } }
+</style>
     </head>
     <body class="is-preload">
         <div id="wrapper">
@@ -33,9 +34,9 @@
 <br />Hosting Arroba:
 <br />_miaA6FO --------> No info
 <br />clientcountry ---> Esta cookie se utilizaba para saber desde que país se conecta el usuario
-<br /><br/>Webcindario.com
+<br />Webcindario.com
 <br />pnetCoun --------> Esta es un spider construido por digitalpoint que visita los sitios más populares en Internet (muchos, muchos millones de ellos) y luego ve las cookies que terminó como resultado de esa visita. Podría terminar con varias cookies de redirecciones, iframes, ejecución de JavaScript, etc. También sólo se ve en la raíz de un dominio.
-<br /><br/>Zabrodhistory.webcindario.com:
+<br />Zabrodhistory.webcindario.com:
 <br />_muid ---> No info
 <br />_ga -----> Nombre del Proveedor: Google Analytics. Se usa para distinguir a los usuarios.
 <br />_gat ----> Nombre del Proveedor: Google Analytics..Se usa para diferenciar entre los diferentes onjetos de seguimiento creados en la sesión. La cookie se crea al cargar la librería javascript y no existe una versión previa de la cookie _gat. La cookie se actualiza cada vez que envia los datos a Google Analytics. La vida de esta cookie es de 10 minutos.

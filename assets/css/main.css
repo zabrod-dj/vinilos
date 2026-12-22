@@ -2273,5 +2273,6 @@ button,
     padding-top: 0; }
 
 /* Negrita uniforme listas Zabrod */
-.ficha-vinilo, .ficha-vinilo a, .ficha-vinilo p, .ficha-vinilo span, .ficha-vinilo li { font-family: Arial, Helvetica, sans-serif !important; font-weight: 700 !important; color: #111111 !important; border-bottom: none !important; }
-.ficha-vinilo a:hover { color: #f56a6a !important; }
+.ficha-vinilo, .ficha-vinilo p, .ficha-vinilo span, .ficha-vinilo li { font-family: Arial, Helvetica, sans-serif !important; font-weight: 700 !important; color: #111111 !important; }
+.ficha-vinilo a, .ficha-vinilo a * { font-family: Arial, Helvetica, sans-serif !important; font-weight: 700 !important; color: #f56a6a !important; border-bottom: none !important; }
+.ficha-vinilo a:hover, .ficha-vinilo a:hover * { color: #111111 !important; text-decoration: underline !important; }

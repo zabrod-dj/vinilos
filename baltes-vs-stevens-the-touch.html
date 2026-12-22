@@ -6,12 +6,12 @@
         <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
         <link rel="stylesheet" href="assets/css/main.css" />
         <style>
-.ficha-vinilo { max-width: 780px; margin: 0 auto; line-height: 1.9; font-size: 1.05em; }
-.ficha-vinilo p[align="center"] { text-align: left; }
-.ficha-vinilo img[align="left"] { float: left !important; margin: 0 3.5em 2em 0 !important; width: 230px; height: 230px; object-fit: cover; border-radius: 8px; box-shadow: 0 6px 18px rgba(0,0,0,0.18); }
-.ficha-vinilo img[width="25"], .ficha-vinilo img[height="14"] { float: none !important; margin: 0 0 0 6px !important; box-shadow: none !important; vertical-align: middle; width: 25px; height: 14px; }
-.ficha-vinilo iframe { clear: both; display: block; width: 100%; max-width: 560px; height: 315px; margin: 2.5em auto 0 auto; border-radius: 8px; }
-@media screen and (max-width: 736px) { .ficha-vinilo img[align="left"] { float: none !important; display: block; margin: 0 auto 1.5em auto !important; } .ficha-vinilo p[align="center"] { text-align: center; } }
+.ficha-vinilo { max-width: 820px; margin: 0 auto; }
+.ficha-columnas { display: flex; justify-content: center; align-items: flex-start; gap: 3.5em; text-align: left; line-height: 1.85; }
+.ficha-columnas .portada-col img { width: 240px; height: 240px; object-fit: cover; border-radius: 8px; box-shadow: 0 6px 18px rgba(0,0,0,0.18); display: block; }
+.ficha-columnas .datos-col img { display: inline-block; vertical-align: middle; margin-left: 6px; width: 25px; height: 14px; }
+.ficha-vinilo iframe { display: block; width: 100%; max-width: 560px; height: 315px; margin: 2.5em auto 0 auto; border-radius: 8px; }
+@media screen and (max-width: 736px) { .ficha-columnas { flex-direction: column; align-items: center; text-align: center; gap: 1.5em; } }
 </style>
     </head>
     <body class="is-preload">
@@ -25,13 +25,8 @@
                         <header class="main">
                             <h1>Baltes vs Stevens - The touch</h1>
                         </header>
-                        <div class="ficha-vinilo">
-                            
-                                
-                                                                <p>
-			<br><p>
-			<p align="center"><img src="images/baltes-vs-stevens-the-touch.jpeg" align="left" width="200" height="200" border="0" />
-			<b>Nombre: Baltes vs Stevens
+                        <div class='ficha-vinilo'><div class='ficha-columnas'><div class='portada-col'><img src="images/baltes-vs-stevens-the-touch.jpeg"  width="200" height="200" border="0" /></div><div class='datos-col'>
+			Nombre: Baltes vs Stevens
 <br>Titulo: The touch
 <br>A: Club mix
 <br>B: Steve Baltes remix
@@ -41,13 +36,8 @@
 <br>Pais: Suiza <img src="images/suiza.gif" width="25" height="14" border="0">
 <br>Año: 2000
 <br>Comprado en: Music Mail Stuttgart Germany
-<br /><iframe referrerpolicy="strict-origin-when-cross-origin" width="420" height="315" src="https://www.youtube-nocookie.com/embed/iv4F26sW31M" frameborder="0" allowfullscreen></iframe>
-
-                                                                
-                                                                		                                			
-
-                        </div>
-                    </section>
+<br /></div></div><iframe referrerpolicy="strict-origin-when-cross-origin" width="420" height="315" src="https://www.youtube-nocookie.com/embed/iv4F26sW31M" frameborder="0" allowfullscreen></iframe></div>
+</section>
                 </div>
             </div>
             <div id="sidebar">
